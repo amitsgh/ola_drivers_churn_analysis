@@ -1,0 +1,23 @@
+[project]
+name = "ola-drivers-churn-analysis"
+version = "2.0.0"
+description = "Driver churn analysis and prediction on the Ola driver dataset"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0",
+    "numpy>=2.2",
+    "pyarrow>=21.0",
+    "matplotlib>=3.10",
+    "seaborn>=0.13.2",
+    "scikit-learn>=1.10",
+    "xgboost>=3.4",
+    "shap>=0.50",
+    "jupyterlab>=4.4",
+    "nbconvert>=7.16",
+    "ipykernel>=6.29",
+    "ipywidgets>=8.1",
+]
+
+[tool.uv]
+package = false
